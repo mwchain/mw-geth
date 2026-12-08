@@ -59,7 +59,7 @@ var (
 	IsthmusL1AttributesSelector = []byte{0x09, 0x89, 0x99, 0xbe}
 
 	// L1BlockAddr is the address of the L1Block contract which stores the L1 gas attributes.
-	L1BlockAddr = common.HexToAddress("0x4200000000000000000000000000000000000015")
+	L1BlockAddr = common.HexToAddress("0x4D43000000000000000000000000000000000015")
 
 	L1BaseFeeSlot = common.BigToHash(big.NewInt(1))
 	OverheadSlot  = common.BigToHash(big.NewInt(5))

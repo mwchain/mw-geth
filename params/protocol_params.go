@@ -24,13 +24,13 @@ import (
 
 var (
 	// The base fee portion of the transaction fee accumulates at this predeploy
-	OptimismBaseFeeRecipient = common.HexToAddress("0x4200000000000000000000000000000000000019")
+	OptimismBaseFeeRecipient = common.HexToAddress("0x4D43000000000000000000000000000000000019")
 	// The L1 portion of the transaction fee accumulates at this predeploy
-	OptimismL1FeeRecipient = common.HexToAddress("0x420000000000000000000000000000000000001A")
+	OptimismL1FeeRecipient = common.HexToAddress("0x4D4300000000000000000000000000000000001A")
 	// The L2 withdrawals contract predeploy address
-	OptimismL2ToL1MessagePasser = common.HexToAddress("0x4200000000000000000000000000000000000016")
+	OptimismL2ToL1MessagePasser = common.HexToAddress("0x4D43000000000000000000000000000000000016")
 	// The operator fee portion of the transaction fee accumulates at this predeploy
-	OptimismOperatorFeeRecipient = common.HexToAddress("0x420000000000000000000000000000000000001B")
+	OptimismOperatorFeeRecipient = common.HexToAddress("0x4D4300000000000000000000000000000000001b")
 )
 
 const (
